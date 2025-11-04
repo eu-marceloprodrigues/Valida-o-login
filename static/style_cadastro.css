@@ -1,0 +1,43 @@
+/*Fundo degrade */
+body {
+  background: linear-gradient(135deg, #e68405, #f210e7);
+  height: 100vh;
+  margin: 0;
+}
+
+/*Bordas arredondadas */
+.card {
+  border-radius: 15px;
+  background-color: #fff;
+}
+/* Título Login */
+.login-title {
+  color: #000000;  /* Azul Bootstrap */
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+/* Labels */
+.form-label {
+  color: #050505; /* Roxo elegante */
+  font-weight: 500;
+}
+
+/* Campos */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+/* Fonte cursiva para o título */
+.login-title {
+  font-family: 'Instagram Sans', cursive;
+  color: #000000;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
